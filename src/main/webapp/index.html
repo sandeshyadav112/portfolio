@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Lavishly+Yours&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0em;
+            padding: 0em;
+        }
+        body{
+            background-color: rgb(89, 89, 247);
+            
+        }
+        nav{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 3em;
+            margin: 1em;
+        
+        }
+        .limitedtime{
+            border: 1px solid rgb(252, 248, 40);
+            border-radius: 10em;
+            padding: 0.3em;
+            background-color: goldenrod;
+            text-align: center;
+
+        }
+        .price{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: whitesmoke;
+            
+            
+        }
+        .rate{
+            font-weight: bold;
+
+        }
+        .time{
+            border: 1px solid rgb(119, 193, 233);
+            border-radius: 5px;
+            color: goldenrod;
+            background-color: rgb(80, 92, 250);
+            text-align: center;
+            padding: 0.15em;
+        }
+        .prices{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: whitesmoke;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 0.5em;
+        }
+        .detail{
+            background-color: aliceblue;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 20em;
+            height: 2.5em;
+            margin-bottom: 5px;
+        }
+        .name{
+            font-family: 'Imperial Script', sans-serif;
+            color:  rgb(119, 193, 233);
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 30px;
+            gap: 0.5em;
+            margin-right: 15em;
+        }
+        .phonee{
+            color: rgb(89, 89, 247);
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 1em;
+            font-size: 20px;
+            text-align: center;
+        }
+        .quote{
+            border: 0.1 solid goldenrod;
+            border-radius: 10px;
+            background-color: goldenrod;
+            color: black;
+            text-align: center;
+            justify-content: center;
+            height: 2em;
+            padding-top: 0.5px;
+        }
+        .all{
+            margin: 2em;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 4em;
+        }
+        .form{
+            border: 0.1px solid rgb(128, 128, 239);
+            border-radius: 10px;
+            width: 30%;
+            height: 70%;
+            background-color: aliceblue;
+        }
+        .form-info{
+            padding: 5px;
+             border: 0.1px solid rgb(128, 128, 239);
+            border-radius: 10px;
+            background: linear-gradient(rgb(250, 248, 92),rgb(238, 205, 17));
+        }
+        .free{
+            font-weight: bold;
+            font-size: 24px;
+        }
+        .slot{
+            padding: 2px;
+            font-size: 18px;
+        }
+        .extra{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 5px;
+            padding: 5px;
+        }
+        .guid{
+            display: flex;
+             border: 0.1px solid rgb(128, 128, 239);
+            border-radius: 10px;
+            background-color: rgb(189, 164, 19);
+            text-align: center;
+            justify-content: center;
+        }
+        .main-form{
+            text-align: left;
+            margin: 7px;
+            padding: 7px;
+            font-size: 20px;
+            color: green;
+            
+
+        }
+         .info{
+            padding: 8px;
+        }
+        .loc{
+             border: 0.1px solid rgb(147, 147, 248);
+            border-radius: 10px;
+            color: aliceblue;
+            display: inline-block;
+            text-align: center;
+            justify-content: center;
+            padding: 5px;
+            margin: 5px;
+            margin-right: 25em;
+            
+        }
+        .info1{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: aliceblue;
+            font-weight: bold;
+            font-size: 45px;
+            margin: 5px;
+            padding: 5px;
+        }
+        .customer{
+            color: goldenrod;
+        }
+        .info2{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 15px;
+            color: aliceblue;
+            padding: 5px;
+            text-align: left;
+            margin-left: 10px;
+        }
+        .info3{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            margin: 12px;
+            gap: 1em;
+        }
+        .morelead{
+             border: 0.1px solid rgb(66, 66, 252);
+            border-radius: 10px;
+            color: aliceblue;
+            padding: 3px;
+            background-color: rgb(66, 66, 252);
+        }
+        .morelead:hover{
+                        background-color: rgb(12, 12, 227);
+
+        }
+        .info4{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 4em;
+            margin-top: 5px;
+            margin: 8px;
+
+        }
+        .webdesined{
+             border: 0.1px solid rgb(128, 128, 239);
+            border-radius: 10px;
+            padding: 10px;
+            margin: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    
+.numbers{
+    color: goldenrod;
+
+}
+.field{
+    color: aliceblue;
+}
+form button{
+    color: black;
+    background-color: rgb(108, 108, 227);
+     border: 0.1px solid rgb(128, 128, 239);
+            border-radius: 10px;
+            height: 2em;
+            width: 5em;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 20px;
+
+}
+.mydata{
+    display: flex;
+    
+    
+    gap: 1em;
+     border: 0.1px solid rgb(128, 128, 239);
+            border-radius: 10px;
+            background-color: rgb(128, 128, 239) ;
+            color: aliceblue;
+            width: 40em;
+            margin: 2px;
+            padding: 10px;
+            margin-left: 10em;
+}
+.myimg{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.myinfo{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: 16px;
+color: aliceblue;
+    
+}
+     .star{
+        color: gold;
+     }  
+     .foot{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        text-decoration: none;
+        color: aliceblue;
+        background-color: rgb(32, 99, 200);
+        position: sticky;
+        margin-top: 4em;
+        padding: 15px;
+        gap: 45em;
+        color: aliceblue;
+        
+.detailf{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 3em;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    
+}
+     }
+     a:hover{
+        color: red;
+        text-decoration: none;
+     }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="limitedtime">LIMITED TIME</div>
+            <div class="price">Website Starting <span class="rate">&#8377; 14999.</span>  </div>
+            <div class="price">Pay in 2 easy instalments |</div>   
+            <div class="price"> Only 8 slots left this month |</div>    
+            <div class="prices">offer end in
+            <div class="time">02:59:05</div>
+            </div>
+        </nav>
+    </header>
+    <section>
+
+  <div class="detail">
+    <div class="name">
+        <div class="sandesh">Sandesh Yadav</div>
+        <div class="designer"> Website Designer</div>
+    </div>
+    <div class="phonee"> 
+        <div class="phone"><a href="tel:+91 8400692142">✆ +8400692142</a> </div>
+        <div class="quote">Get Free Quote</div>
+    </div>
+   
+  </div>
+
+
+
+  <div class="all">
+
+<div class="info">
+    <div class="loc">&#128205; Mumbai, Noida and Delhi </div>
+
+    <div class="info1">Get a Professional Website <br> That <span class="customer">Bring More Customer.</span></div>
+    <div class="info2">A customer website built to attract lleads, build trust, and grow your bussiness - starting at just ₹14999.<br> Fast delivery. No tech headaches</div>
+    <div class="info3">
+
+        <div class="morelead">✔ More Leads & Enquiries</div>
+        <div class="morelead">✔ Mobile Friendly</div>
+        <div class="morelead">✔ SEO Optimized</div>
+        <div class="morelead">✔ Fast Delivary</div>
+        <div class="morelead">✔ Whatsapp Intgration</div>
+
+    </div>
+
+    <div class="info4">
+
+        <div class="webdesined">
+            <div class="numbers">50+</div>
+            <div class="field">Websites Designed</div>
+        </div>
+
+         <div class="webdesined">
+            <div class="numbers">5 &#9733;</div>
+            <div class="field">Client Rating</div>
+        </div>
+
+         <div class="webdesined">
+            <div class="numbers">3+</div>
+            <div class="field">Year Experience</div>
+        </div>
+
+         <div class="webdesined">
+            <div class="numbers">7 Days</div>
+            <div class="field">support avaliable</div>
+        </div>
+
+
+    </div>
+
+
+</div>
+<div class="form">
+<div class="form-info">
+    <div class="free">Get Free Website Consultation</div>
+    <div class="slot">Websites starting ₹14999. Limited slots this month</div>
+    <div class="extra">
+        <div class="guid">✔ Free Domain Guidance</div>
+         <div class="guid">✔ Free SSL Setup</div>
+          <div class="guid">✔ Free SEO Audit</div>
+    </div>
+
+    
+
+</div>
+<div class="main-form">
+    <form method="get" action="dbms">
+        <label for="yourname">Your Name</label>
+        <input type="text" name="name" placeholder="       Enter Your Name" required>
+<br>
+<br>
+         <label for="mobile">Mobile Number</label>
+        <input type="number" name="mobile" placeholder="    Enter Phone Number" required>
+<br><br>
+         <label for="email">Email Id</label>
+        <input type="text" name="email" placeholder="       @gmail.com">
+<br>
+<br>
+         <label for="business">Business Name</label>
+        <input type="text" name="business" placeholder="        Bussiness">
+<br>
+<br>
+<input type="submit" value="Submit">
+    </form>
+
+</div>
+</div>
+
+
+
+  </div>
+  <div class="mydata">
+    <div class="myimg">
+<img src="C:\Users\Sandesh Yadav\Desktop\IMAGE.jpg" height="50em" width="50em" alt="Sandesh Yadav's image">
+
+    </div>
+    <div class="myinfo">
+Sandesh Yadav -Founder and Manager of SS Privet Limited<br>
+<span class="star">&#9733; &#9733; &#9733; &#9733; &#9733;</span> <br>
+3+ Years, 25+ Project, 50+ Websites Delivered. -Mumbai & Noida 
+
+    </div>
+  </div>
+
+        
+    </section>
+    <footer>
+        <div class="foot">
+
+            <div class="addf">
+                &#128205; Mumbai, Noida and Delhi 
+            </div>
+
+<div class="detailf">
+   <a href="mailto:py266973@gmail.com"> &#x2709; Gmail</a>
+        <a href="https://wa.me/8400692142">Chat On Whatsapp</a>
+        <a href="tel: +91 8400692142" > ✆ Call Me</a>
+
+</div>
+
+
+        </div>
+     
+        
+    </footer>
+</body>
+</html>
